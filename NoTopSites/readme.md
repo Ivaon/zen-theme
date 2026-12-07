@@ -1,5 +1,8 @@
 # No Top Sites
 
+>[!important]
+>With Zen v1.25b+, you can now disable those shortcuts links in the Settings page: `about:preferences#search`
+
 Annoyed with top sites that appear when you open the URL bar? With this mod, you can now hide them!
 
 ## Installation
